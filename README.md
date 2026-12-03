@@ -69,7 +69,3 @@ I'm particularly interested in turning ideas into **usable products**, especiall
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
 
 ---
-
-
-### 🧠 Areas of Interest
----
