@@ -13,8 +13,6 @@
 
 ### 👨🏾‍💻 About Me
 
-I'm a **software engineer** interested in building reliable, useful software that solves real problems.
-
 I enjoy working across the full stack; from designing interfaces and APIs to databases, authentication, deployment, and the architecture behind production applications.
 
 My main interests are:
@@ -74,14 +72,4 @@ I'm particularly interested in turning ideas into **usable products**, especiall
 
 
 ### 🧠 Areas of Interest
-
-- **Software Engineering:** Full-stack development, API design, scalable architecture, and application security.
-- **Artificial Intelligence:** AI in systems, prediction and analysis.
-- **Data:** Data science, data analysis, visualization, and practical machine learning.
-- **Product Engineering:** SaaS, progressive web apps, mobile applications, and cloud deployment.
-
 ---
-
-<p align="center">
-  <sub>💬 Let's connect over software engineering, SaaS, data, and practical technology.</sub>
-</p>
